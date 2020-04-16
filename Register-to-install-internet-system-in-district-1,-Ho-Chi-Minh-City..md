@@ -1,6 +1,6 @@
 FPT District 1 is currently under the branch of FPT 124 Suong Nguyet Anh and managed by FPT HCM, which is responsible for supervising business activities in 15 wards in District 1 in Ho Chi Minh City.
 
-FPT telecom is the No. 1 provider of fpt optical cable internet service in District 1 Ho Chi Minh City in 2018-2019, thanks to GPON technology, FPT Telecom has invested underground FPT fiber optic infrastructure with a lot of costs. In order to provide households and businesses, large corporations in District 1 Ho Chi Minh City can use the FPT Internet provided by FPT Telecom.
+FPT telecom is the No. 1 provider of fpt optical cable internet service in District 1 Ho Chi Minh City in 2018-2019, thanks to GPON technology, FPT Telecom has invested underground FPT fiber optic infrastructure with a lot of costs. In order to provide households and businesses, large corporations in District 1 Ho Chi Minh City can use the FPT Internet provided by FPT Telecom. For more information, please refer to the article about Ho Chi Minh fpt network>>> [mạng internet fpt Hồ Chí Minh](https://internetvietnam.net/internet-tp-ho-chi-minh)
 
 Customers installing FPT fiber optic network in District 1 only need to contact the FPT switchboard to provide the exact address on which routes, buildings, buildings, offices, buildings in District 1 to get telecom fpt for employees. survey lines, infrastructure from which to verify whether or not the fiber optic cable can be deployed.
 
@@ -17,7 +17,7 @@ Installing FPT internet in District 1 Ho Chi Minh City - customers have the oppo
 
 The two main services that FPT telecom provides in District 1 are FPT fiber optic cable internet with speeds of up to 80 Mbps and FPT Digital HD television, which allows watching more than 150 special TV channels at home and abroad. To install FPT internet in district 1, customers only need to contact FPT hotline and get quick advice.
 
-More view >>> [https://github.com/dulichviet1/Travel-Viet-Nam-/wiki/Kinh-Nghi%E1%BB%87m-Du-L%E1%BB%8Bch-C%E1%BB%91-%C4%90%C3%B4-Hu%E1%BA%BF-T%E1%BB%B1-T%C3%BAc-M%E1%BB%9Bi-Nh%E1%BA%A5t.](Kinh Nghiệm Du Lịch Cố Đô Huế Tự Túc Mới Nhất.).
+More view >>> [kinh nghiệm du lịch Hội An](https://github.com/dulichviet1/Travel-Viet-Nam-/wiki/Kinh-Nghi%E1%BB%87m-Du-L%E1%BB%8Bch-Ph%E1%BB%91-C%E1%BB%95-H%E1%BB%99i-An-T%E1%BB%B1-T%C3%BAc-M%E1%BB%9Bi-Nh%E1%BA%A5t.)
 
 **Differences between FPT District 1 internet and other operators:**
 
